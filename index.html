@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сайт визитка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+<header>
+    <div class="header-left">
+    <h1>Сайт визитка Ангелина</h1>
+    <p>Персональный сайт информации</p>
+    <img src="images/phot2.jpeg" alt="Полоска" 
+     style="width: 200px; height: auto; float: right; margin-top: 10px;">
+   
+    <nav>
+        <a href="#about">О себе</a>
+        <a href="#skills">Навыки</a>
+        <a href="#projects">Проекты</a>
+        <a href="#contacts">Контакты</a>
+        <a href="#hobby">Хобби</a>
+    </nav>
+   </div>
+   <p><button onclick="toggleTheme()">Тёмная тема</button></p>
+</header>
+
+<main>
+    <section>
+        <h1>Приветствие</h1>
+        <p>Добро пожаловать на мой сайт визитка</p>
+        <p>Сайт по учебной практике с моей информацией</p>
+    </section>
+
+    <section id="about">
+        <h2>О себе</h2>
+        <img src="images/photo3.jpeg" alt="фото" class="avatar">
+        <p>Я являюсь студенткой Торайгыров университета</p>
+        <p>
+            Имя: Ангелина<br>
+            Возраст: 19<br>
+            Город: Павлодар<br>
+            Университет: ПГУ<br>
+            Специальность: Computer Science
+        </p>
+      
+    <h2>Навыки</h2>
+
+    <p>HTML</p>
+    <div class="bar"><div class="fill html"></div></div>
+
+    <p>CSS</p>
+    <div class="bar"><div class="fill css"></div></div>
+
+    <p>C++</p>
+    <div class="bar"><div class="fill cpp"></div></div>
+
+    <p>Python</p>
+    <div class="bar"><div class="fill python"></div></div>
+</section>
+<section id="hobby">
+    <h2>Интересы</h2>
+    <ul>
+        <li>Веб-разработка</li>
+        <li>Дизайн и оформление сайтов</li>
+        <li>Бьюти-сфера (ногти, уход)</li>
+        <li>Саморазвитие и обучение</li>
+    </ul>
+</section>
+    <section id="projects" >
+    <h2>Проекты</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Сайт салона красоты</h3>
+            <p>Учебный проект. Онлайн-запись клиентов.</p>
+        <img src="images/photo4.jpg" alt="Фото Ангелины" class="photo-big">
+        </div>
+
+        <div class="card">
+            <h3>Сайт украшений</h3>
+            <p>Каталог украшений ручной работы.</p>
+            <img src="images/photo5.jpg" alt="Фото Ангелины" class="photo-big">
+        </div>
+
+        <div class="card">
+            <h3>Сайт-визитка</h3>
+            <p>Персональный сайт для учебной практики.</p>
+        </div>
+    </div>
+</section>
+    
+    </section>
+
+    <section id="contacts">
+    <h2>контакты</h2>
+    <p>📲 whatsApp: 8775*****47</p>
+    <p>💌почта:gor********@gmail.com </p>
+    </section>
+</main>
+
+
+<script>
+function toggleTheme() {
+    document.body.classList.toggle("dark");
+}
+
+function openModal() {
+    document.getElementById("modal").style.display = "block";
+}
+
+function closeModal() {
+    document.getElementById("modal").style.display = "none";
+}
+</script>
+
+</script>
+<button onclick="scrollToTop()" id="topBtn">↑ Наверх</button>
+
+<script>
+function scrollToTop() {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+}
+</script>
+<footer>
+    <p>© 2026 Сайт-визитка Ангелины</p>
+</footer>
+<div id="modal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">×</span>
+        <h2>Обо мне</h2>
+        <p>
+            Я студентка Computer Science, изучаю веб-разработку
+            и создаю учебные проекты в рамках практики.
+        </p>
+    </div>
+</div>
+</body>
+</html>
